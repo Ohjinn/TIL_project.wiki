@@ -10,4 +10,4 @@ const **member_CodingPeople** = `["서지희", "장호진", "윤영현", "이한
 
 ***
 
-url : http://ohjinn.shop/
+url : https://ohjinn.shop/
